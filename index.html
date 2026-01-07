@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="pt-br" class="scroll-smooth">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Mitalo Amon — Portfólio</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    
+</head>
+<body class="text-gray-800">
+
+    <nav class="py-4 sticky top-0 z-30 nav-glass">
+        <div class="container-lg flex items-center justify-between">
+            <a href="#home" class="flex items-center space-x-3">
+                <div class="rounded-full w-10 h-10 flex items-center justify-center glass" style="padding:6px;">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M4 12h16M12 4v16" stroke="#16a34a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </div>
+                <span class="text-lg font-semibold">Mitalo Amon</span>
+            </a>
+
+            <div class="hidden md:flex space-x-6 nav-links">
+                <a class="nav-link text-gray-700 hover:text-gray-900" href="#home">Home</a>
+                <a class="nav-link text-gray-700 hover:text-gray-900" href="#sobre">Sobre</a>
+                <a class="nav-link text-gray-700 hover:text-gray-900" href="#habilidades">Habilidades</a>
+                <a class="nav-link text-gray-700 hover:text-gray-900" href="#experiencia">Experiência</a>
+                <a class="nav-link text-gray-700 hover:text-gray-900" href="#projetos">Projetos</a>
+                <a class="nav-link text-gray-700 hover:text-gray-900" href="#contato">Contato</a>
+            </div>
+
+            <div class="hidden md:flex items-center space-x-4">
+                <a id="hireBtn" href="https://wa.me/5571992179241" target="_blank" class="px-4 py-2 rounded-full cta-green shadow-sm text-sm font-semibold">Contrate-me</a>
+            </div>
+
+            <div class="md:hidden">
+                <button id="mobileOpen" class="icon-btn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M3 6h18M3 12h18M3 18h18" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/></svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- MENU LATERAL MOBILE -->
+    <div id="mobileMenu"
+    class="fixed top-0 right-0 h-full w-64 bg-white shadow-2xl z-50 transform translate-x-full transition-transform duration-300 ease-out border-l border-gray-200">
+
+    <div class="flex items-center justify-between px-6 py-4 border-b border-gray-100">
+        <span class="font-semibold text-lg text-gray-800">Menu</span>
+        <button id="mobileClose" class="text-gray-500 text-2xl hover:text-gray-800 transition">
+        &times;
+        </button>
+    </div>
+
+    <nav class="flex flex-col space-y-4 px-6 py-6 text-gray-700 font-medium">
+        <a href="#home" class="mobile-link hover:text-green-600">🏠 Home</a>
+        <a href="#sobre" class="mobile-link hover:text-green-600">👤 Sobre</a>
+        <a href="#habilidades" class="mobile-link hover:text-green-600">⚙️ Habilidades</a>
+        <a href="#experiencia" class="mobile-link hover:text-green-600">💼 Experiência</a>
+        <a href="#projetos" class="mobile-link hover:text-green-600">📁 Projetos</a>
+        <a href="#contato" class="mobile-link hover:text-green-600">✉️ Contato</a>
+    </nav>
+    </div>
+
+    <header id="home" class="pt-8 pb-16 hero-bg">
+        <div class="container-lg grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+            <div>
+                <h1 class="font-extrabold tracking-tight text-5xl sm:text-6xl lg:text-7xl mb-6 text-gray-900 dark:text-white">Mitalo Ammon</h1>
+                <p class="block text-green-600 dark:text-green-400 mt-4 text-2xl sm:text-4xl lg:text-5xl">Desenvolvedor Fullstack</p>
+                <p class="mt-6 text-gray-600 max-w-xl">
+                    Sou desenvolvedor full-stack com experiência em PHP (Laravel), JavaScript (Node/Front), bancos relacionais e automações. Gosto de construir sistemas com foco em usabilidade e performance.
+                </p>
+
+                <div class="mt-8 flex items-center space-x-4">
+                    <a href="https://wa.me/5571992179241" target="_blank" class="px-5 py-3 rounded-full cta-green flex items-center space-x-3 shadow-lg">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M21 12a9 9 0 10-2.6 6.05L22 22l-3.94-1.94A9 9 0 0021 12z" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        <span class="font-semibold">Contrate-me</span>
+                    </a>
+                    <a href="#projetos" class="px-5 py-3 rounded-full border glass flex items-center space-x-3 hover:shadow-md">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M3 7h18M3 12h18M3 17h18" stroke="#0f172a" stroke-width="1.4" stroke-linecap="round"/></svg>
+                        <span>Veja meus projetos</span>
+                    </a>
+                </div>
+
+                <div class="mt-8 flex items-center space-x-3">
+                    <a class="icon-btn" href="https://github.com/mitaloammon" target="_blank" aria-label="GitHub">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 2C7.03 2 3 6.03 3 11c0 4 2.53 7.4 6.04 8.6.44.08.6-.19.6-.42v-1.48c-2.45.52-2.97-1.2-2.97-1.2-.4-1.05-.98-1.33-.98-1.33-.8-.54.06-.53.06-.53.88.06 1.34.9 1.34.9.78 1.32 2.06.94 2.56.72.08-.56.3-.94.54-1.16C8.8 16.6 6.78 15.72 6.78 11.9c0-.92.33-1.67.86-2.26-.09-.22-.37-1.12.08-2.34 0 0 .7-.22 2.3.86A7.96 7.96 0 0112 7.6c.71.01 1.42.1 2.07.3 1.6-1.08 2.3-.86 2.3-.86.45 1.22.16 2.12.08 2.34.53.6.86 1.35.86 2.26 0 3.85-2.03 4.7-3.97 4.95.31.27.58.78.58 1.58v2.34c0 .23.16.51.61.42A9.02 9.02 0 0021 11c0-4.97-4.03-9-9-9z" fill="#111827"/></svg>
+                    </a>
+                    <a class="icon-btn" href="https://instagram.com/mitalo.ammon" target="_blank" aria-label="Instagram">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="#111827" stroke-width="1.2"/><path d="M7 12a5 5 0 115 5 5 5 0 01-5-5z" stroke="#111827" stroke-width="1.2"/><path d="M17.5 6.5h.01" stroke="#111827" stroke-width="1.6" stroke-linecap="round"/></svg>
+                    </a>
+                    <a class="icon-btn" href="https://www.linkedin.com/in/mitalo-ammon/" target="_blank" aria-label="LinkedIn">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="2" stroke="#111827" stroke-width="1.2"/><path d="M7 10v7M7 7v.01M11 10v7M11 7a.5.5 0 110 1M15 10v7M15 7a.5.5 0 110 1" stroke="#111827" stroke-width="1.2" stroke-linecap="round"/></svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="flex justify-center lg:justify-end">
+                <div class="relative w-96 h-96 rounded-full overflow-hidden bg-background/80 backdrop-blur-xl p-1 shadow-[0_8px_30px_rgb(0,0,0,0.12)] dark:shadow-[0_8px_30px_rgba(0,0,0,0.3)]">
+                    <img 
+                        src="./assets/img/profile.jpeg" 
+                        alt="Mitalo"
+                        class="w-full h-full object-cover object-center rounded-full"
+                    />
+                </div>
+            </div>
+        </div>
+    </header>
+
+   <section id="sobre" class="py-12">
+    <div class="container-lg glass p-8">
+        <h2 class="text-2xl font-semibold mb-4 text-center">Sobre mim</h2>
+        <p class="text-gray-700 leading-relaxed text-center max-w-3xl mx-auto">
+        Sou um desenvolvedor <strong>Full Stack</strong> apaixonado por criar soluções que unem
+        <strong>usabilidade, performance e propósito</strong>.  
+        Com formação em <strong>Análise e Desenvolvimento de Sistemas</strong> na rede SENAI, 
+        atuo profissionalmente com foco em desenvolvimento web e integrações entre sistemas.
+        </p>
+
+        <div class="sobre-icons mt-10">
+        <div>
+            <i class="fas fa-laptop-code"></i>
+            <h4 class="font-semibold text-gray-800">Back-end</h4>
+            <p class="text-gray-600 text-sm">Laravel, Node.js e APIs RESTful</p>
+        </div>
+        <div>
+            <i class="fas fa-paint-brush"></i>
+            <h4 class="font-semibold text-gray-800">Front-end</h4>
+            <p class="text-gray-600 text-sm">Vue.js, AngularJS e TailwindCSS</p>
+        </div>
+        <div>
+            <i class="fas fa-database"></i>
+            <h4 class="font-semibold text-gray-800">Bancos de dados</h4>
+            <p class="text-gray-600 text-sm">MySQL, PostgreSQL, JSON</p>
+        </div>
+        <div>
+            <i class="fas fa-users-cog"></i>
+            <h4 class="font-semibold text-gray-800">Metodologias</h4>
+            <p class="text-gray-600 text-sm">SCRUM, Git, Code Review</p>
+        </div>
+        </div>
+    </div>
+    </section>
+
+    <section id="habilidades" class="py-12">
+  <div class="container-lg glass p-8">
+    <h2 class="text-2xl font-semibold mb-4 text-center">Minhas Habilidades</h2>
+    <p class="text-gray-700 text-center mb-8">Tecnologias e ferramentas que utilizo no meu dia a dia de desenvolvimento:</p>
+
+    <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-8 text-center">
+      <div>
+        <i class="fab fa-laravel text-red-600 text-4xl mb-2"></i>
+        <p class="font-semibold text-gray-800">Laravel</p>
+      </div>
+      <div>
+        <i class="fab fa-js text-yellow-400 text-4xl mb-2"></i>
+        <p class="font-semibold text-gray-800">JavaScript</p>
+      </div>
+      <div>
+        <i class="fab fa-react text-blue-500 text-4xl mb-2"></i>
+        <p class="font-semibold text-gray-800">React</p>
+      </div>
+      <div>
+        <i class="fab fa-vuejs text-green-500 text-4xl mb-2"></i>
+        <p class="font-semibold text-gray-800">Vue.js</p>
+      </div>
+      <div>
+        <i class="fas fa-database text-gray-700 text-4xl mb-2"></i>
+        <p class="font-semibold text-gray-800">MySQL / PostgreSQL</p>
+      </div>
+      <div>
+        <i class="fas fa-cloud text-blue-400 text-4xl mb-2"></i>
+        <p class="font-semibold text-gray-800">APIs RESTful</p>
+      </div>
+      <div>
+        <i class="fas fa-code-branch text-green-600 text-4xl mb-2"></i>
+        <p class="font-semibold text-gray-800">Git / GitHub</p>
+      </div>
+      <div>
+        <i class="fas fa-tasks text-indigo-500 text-4xl mb-2"></i>
+        <p class="font-semibold text-gray-800">Metodologias Ágeis</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experiencia" class="py-16 experience-bg">
+  <div class="container-lg">
+    <h2 class="text-2xl font-semibold mb-10 text-center">Experiência</h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+      <!-- DYNA TECNOLOGIA -->
+      <div class="experience-card glass p-6 rounded-2xl hover:scale-[1.02] transition-transform duration-300 ease-out relative overflow-hidden">
+        <div class="absolute inset-0 opacity-0 hover:opacity-100 transition-opacity duration-500 bg-gradient-to-br from-green-200/10 to-transparent pointer-events-none"></div>
+        <h3 class="font-semibold text-lg mb-1">Engenheiro de Desenvolvimento de Software | Full Stack — Dyna Tecnologia</h3>
+        <p class="text-sm text-gray-600 mb-4">Maio 2025 — Outubro 2025 · <span class="italic">Remoto</span></p>
+        <ul class="list-disc ml-5 text-gray-700 text-sm space-y-1 leading-relaxed">
+          <li>Desenvolvimento e manutenção de sistema Omnichannel com Laravel e Vue.js (Inertia.js).</li>
+          <li>Criação de APIs RESTful com autenticação JWT e boas práticas de arquitetura.</li>
+          <li>Modelagem de dados e uso avançado de Eloquent ORM (JSON, tabelas pivot, filtros dinâmicos).</li>
+          <li>Automatização com filas de jobs e agendamento de tarefas.</li>
+          <li>Criação de módulos de relatórios e visualização de dados.</li>
+          <li>Integração com APIs externas como WhatsApp Business API.</li>
+          <li>Trabalho em ambiente ágil (Scrum) e versionamento com Git.</li>
+        </ul>
+      </div>
+
+      <!-- ERS SISTEMAS E CONSULTORIA -->
+      <div class="experience-card glass p-6 rounded-2xl hover:scale-[1.02] transition-transform duration-300 ease-out relative overflow-hidden">
+        <div class="absolute inset-0 opacity-0 hover:opacity-100 transition-opacity duration-500 bg-gradient-to-br from-green-200/10 to-transparent pointer-events-none"></div>
+        <h3 class="font-semibold text-lg mb-1">Engenheiro de Desenvolvimento de Software | Full Stack — ERS Sistemas e Consultoria</h3>
+        <p class="text-sm text-gray-600 mb-4">Agosto 2023 — Setembro 2024 · <span class="italic">Híbrido</span></p>
+        <ul class="list-disc ml-5 text-gray-700 text-sm space-y-1 leading-relaxed">
+          <li>Desenvolvimento de sistema ERP para o setor público (Estado da Bahia) usando Adianti Builder e PHP nativo.</li>
+          <li>Integração de low-code com código personalizado para acelerar entregas.</li>
+          <li>Modelagem e otimização de tabelas MySQL visando desempenho e escalabilidade.</li>
+          <li>Controle de versão e colaboração via Git e GitHub.</li>
+          <li>Participação ativa em processos ágeis Scrum.</li>
+        </ul>
+      </div>
+
+      <!-- FLASH ENTREGAS BRASIL -->
+      <div class="experience-card glass p-6 rounded-2xl hover:scale-[1.02] transition-transform duration-300 ease-out relative overflow-hidden">
+        <div class="absolute inset-0 opacity-0 hover:opacity-100 transition-opacity duration-500 bg-gradient-to-br from-green-200/10 to-transparent pointer-events-none"></div>
+        <h3 class="font-semibold text-lg mb-1">Engenheiro de Desenvolvimento de Software | Full Stack — Flash Entregas Brasil</h3>
+        <p class="text-sm text-gray-600 mb-4">Novembro 2022 — Abril 2023 · <span class="italic">Presencial</span></p>
+        <ul class="list-disc ml-5 text-gray-700 text-sm space-y-1 leading-relaxed">
+          <li>Desenvolvimento e aprimoramento de funcionalidades em sistema de gestão de entregas (CodeIgniter, PHP, MySQL, JS, Bootstrap).</li>
+          <li>Criação de dashboards financeiros para análise de desempenho.</li>
+          <li>Otimização de consultas SQL para integridade e precisão dos dados.</li>
+          <li>Melhoria da usabilidade de formulários e fluxos de trabalho.</li>
+          <li>Colaboração com equipe ágil e revisão de código.</li>
+        </ul>
+      </div>
+
+      <!-- SIMETRIA TECNOLOGIA -->
+      <div class="experience-card glass p-6 rounded-2xl hover:scale-[1.02] transition-transform duration-300 ease-out relative overflow-hidden">
+        <div class="absolute inset-0 opacity-0 hover:opacity-100 transition-opacity duration-500 bg-gradient-to-br from-green-200/10 to-transparent pointer-events-none"></div>
+        <h3 class="font-semibold text-lg mb-1">Engenheiro de Desenvolvimento de Software | Full Stack — Simetria Tecnologia</h3>
+        <p class="text-sm text-gray-600 mb-4">Julho 2022 — Dezembro 2022 · <span class="italic">Presencial</span></p>
+        <ul class="list-disc ml-5 text-gray-700 text-sm space-y-1 leading-relaxed">
+          <li>Desenvolvimento de sistema de gestão educacional (Laravel, AngularJS, NodeJS, Bootstrap, PostgreSQL).</li>
+          <li>Correção de bugs, otimização de desempenho e melhorias de acessibilidade.</li>
+          <li>Participação em sprints e cerimônias Scrum.</li>
+          <li>Execução de consultas SQL e colaboração em discussões técnicas.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <section id="projetos" class="py-12">
+        <div class="container-lg">
+            <div class="flex items-center justify-between mb-6">
+                <h2 class="text-xl font-semibold">Projetos em destaque</h2>
+                <a href="https://github.com/mitaloammon" target="_blank" class="text-sm font-medium text-gray-700 hover:underline">Ver no GitHub →</a>
+            </div>
+
+            <div id="projectsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="col-span-full text-center text-gray-500" id="projectsLoading">Carregando projetos...</div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contato" class="py-12">
+        <div class="container-lg text-center">
+            <div class="glass inline-block p-6 rounded-lg">
+                <h3 class="font-semibold mb-2">Vamos conversar?</h3>
+                <p class="text-gray-700 mb-4">Estou sempre interessado em novos projetos e desafios. Entre em contato para conversarmos como posso ajudar.</p>
+
+                <div class="flex items-center justify-center space-x-4 mb-4">
+                    <a href="https://wa.me/5571992179241" target="_blank" class="px-4 py-2 rounded-full cta-green flex items-center space-x-2 shadow">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M21 12a9 9 0 10-2.6 6.05L22 22l-3.94-1.94A9 9 0 0021 12z" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        <span>WhatsApp</span>
+                    </a>
+
+                    <a href="mailto:seuemail@exemplo.com" class="px-4 py-2 rounded-full border glass flex items-center space-x-2">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M3 8l8.5 6L20 8" stroke="#0f172a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        <span>Email</span>
+                    </a>
+                </div>
+
+                <div class="flex items-center justify-center space-x-4 mt-2">
+                    <a class="icon-btn" href="https://github.com/mitaloammon" target="_blank" aria-label="GitHub">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 2C7.03 2 3 6.03 3 11c0 4 2.53 7.4 6.04 8.6.44.08.6-.19.6-.42v-1.48c-2.45.52-2.97-1.2-2.97-1.2-.4-1.05-.98-1.33-.98-1.33-.8-.54.06-.53.06-.53.88.06 1.34.9 1.34.9.78 1.32 2.06.94 2.56.72.08-.56.3-.94.54-1.16C8.8 16.6 6.78 15.72 6.78 11.9c0-.92.33-1.67.86-2.26-.09-.22-.37-1.12.08-2.34 0 0 .7-.22 2.3.86A7.96 7.96 0 0112 7.6c.71.01 1.42.1 2.07.3 1.6-1.08 2.3-.86 2.3-.86.45 1.22.16 2.12.08 2.34.53.6.86 1.35.86 2.26 0 3.85-2.03 4.7-3.97 4.95.31.27.58.78.58 1.58v2.34c0 .23.16.51.61.42A9.02 9.02 0 0021 11c0-4.97-4.03-9-9-9z" fill="#111827"/></svg>
+                    </a>
+
+                    <a class="icon-btn" href="https://instagram.com/mitalo.ammon" target="_blank" aria-label="Instagram">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="#111827" stroke-width="1.2"/><path d="M7 12a5 5 0 115 5 5 5 0 01-5-5z" stroke="#111827" stroke-width="1.2"/><path d="M17.5 6.5h.01" stroke="#111827" stroke-width="1.6" stroke-linecap="round"/></svg>
+                    </a>
+
+                    <a class="icon-btn" href="https://www.linkedin.com/in/mitalo-amon" target="_blank" aria-label="LinkedIn">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="2" stroke="#111827" stroke-width="1.2"/><path d="M7 10v7M7 7v.01M11 10v7M11 7a.5.5 0 110 1M15 10v7M15 7a.5.5 0 110 1" stroke="#111827" stroke-width="1.2" stroke-linecap="round"/></svg>
+                    </a>
+                </div>
+
+                <p class="text-sm text-gray-500 mt-6">© <span id="year"></span> Mitalo Amon. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./assets/js/main.js" defer></script>
+</body>
+</html>
